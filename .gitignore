@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Demo video is not redistributed (see README: "Demo video")
+server/public/media/*.mp4
+server/public/media/*.webm
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

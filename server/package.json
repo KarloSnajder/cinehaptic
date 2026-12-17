@@ -1,0 +1,23 @@
+{
+  "name": "cinehaptic-server",
+  "version": "1.0.0",
+  "description": "WebSocket poslužitelj za sinkronizaciju fizičkih efekata (vibracija, bljeskalica) s reprodukcijom filma",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.ts",
+    "fake-phone": "node tools/fake-phone.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.0",
+    "typescript": "^5.8.0"
+  }
+}

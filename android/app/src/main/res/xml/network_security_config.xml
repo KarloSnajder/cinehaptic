@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Od Androida 9 (API 28) nešifrirani promet (http://, ws://) je prema zadanim postavkama blokiran.
+  Prototip se spaja na laptop u lokalnoj Wi-Fi mreži čija IP adresa nije unaprijed poznata,
+  pa je nešifrirani promet ovdje dopušten. U produkcijskoj aplikaciji koristio bi se wss:// (TLS)
+  i ova bi se postavka uklonila. Ovo je svjesno ograničenje prototipa.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
